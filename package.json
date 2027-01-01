@@ -1,0 +1,9 @@
+{
+  "name": "pixel-arena",
+  "version": "0.1.0",
+  "description": "Real-time multiplayer top-down arena shooter with an authoritative Node server and server-side bots",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test --test-timeout=20000" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}
